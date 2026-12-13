@@ -1,0 +1,3 @@
+# Business impact and recommendations
+
+1. Plan capacity on the interval, not the point: staff to the median, hold contingency toward the upper bound. 2. Benchmark against the deprivation segment, not the national average, before judging performance. 3. Investigate authorities whose actual demand repeatedly beats forecast — that residual is a prompt about thresholds, recording or unmet need, not automatically failure. 4. Refresh annually when DfE publishes; re-run the backtest before trusting a new model. No savings are claimed: this project demonstrates decision support, not measured financial impact.
