@@ -1,0 +1,128 @@
+{
+  "quality": {
+    "rows": 2129,
+    "authorities": 163,
+    "years": [
+      2013,
+      2026
+    ],
+    "missing_target": 30,
+    "imd_match_rate": 0.9760450915922968
+  },
+  "best_model": "Ridge regression",
+  "scores": [
+    {
+      "model": "Ridge regression",
+      "mae": 31.898,
+      "rmse": 56.05,
+      "mape_pct": 8.312,
+      "bias": 4.022,
+      "n": 898
+    },
+    {
+      "model": "Persistence (naive)",
+      "mae": 32.156,
+      "rmse": 57.397,
+      "mape_pct": 8.378,
+      "bias": 2.107,
+      "n": 898
+    },
+    {
+      "model": "Extra trees",
+      "mae": 32.309,
+      "rmse": 56.815,
+      "mape_pct": 8.47,
+      "bias": 1.541,
+      "n": 898
+    },
+    {
+      "model": "Random forest",
+      "mae": 32.867,
+      "rmse": 59.862,
+      "mape_pct": 8.552,
+      "bias": 1.031,
+      "n": 898
+    },
+    {
+      "model": "Histogram gradient boosting",
+      "mae": 33.881,
+      "rmse": 59.143,
+      "mape_pct": 8.755,
+      "bias": 1.563,
+      "n": 898
+    }
+  ],
+  "residual_sd": 55.936,
+  "latest_year": 2026,
+  "forecast_median": {
+    "2027": 353.0,
+    "2028": 356.5,
+    "2029": 349.2
+  },
+  "corr_imd_rate": 0.395,
+  "corr_idaci_rate": 0.369,
+  "segments": [
+    {
+      "segment": 0,
+      "cin_31march_rate": 470.26,
+      "imd_score": 31.82,
+      "idaci_score": 0.25,
+      "change_since_first": 31.98
+    },
+    {
+      "segment": 1,
+      "cin_31march_rate": 316.6,
+      "imd_score": 15.82,
+      "idaci_score": 0.13,
+      "change_since_first": 37.31
+    },
+    {
+      "segment": 2,
+      "cin_31march_rate": 964.3,
+      "imd_score": 13.36,
+      "idaci_score": 0.05,
+      "change_since_first": 485.45
+    },
+    {
+      "segment": 3,
+      "cin_31march_rate": 351.96,
+      "imd_score": 25.68,
+      "idaci_score": 0.2,
+      "change_since_first": -55.07
+    }
+  ],
+  "top_importance": [
+    {
+      "feature": "lag1",
+      "importance": 1.123
+    },
+    {
+      "feature": "imd_score",
+      "importance": 0.376
+    },
+    {
+      "feature": "income_score",
+      "importance": 0.135
+    },
+    {
+      "feature": "health_score",
+      "importance": 0.045
+    },
+    {
+      "feature": "idaci_score",
+      "importance": 0.028
+    },
+    {
+      "feature": "lag2",
+      "importance": 0.024
+    },
+    {
+      "feature": "education_score",
+      "importance": 0.023
+    },
+    {
+      "feature": "roll3",
+      "importance": 0.019
+    }
+  ]
+}
