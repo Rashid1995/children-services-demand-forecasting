@@ -1,0 +1,3 @@
+# Methodology
+
+Panel forecasting with rolling-origin evaluation. For each test year 2021-2026 the model trains only on earlier years. Features are lagged at least one year to prevent leakage. MAE is the selection metric because it is in the units planners use (children per 10,000) and is less dominated by small-authority outliers than RMSE; RMSE, MAPE and bias are reported alongside. Forecasts are recursive: each forecast year feeds the next, and 80% intervals use backtest residual standard deviation scaled by sqrt(horizon) — a transparent approximation, disclosed as such, rather than a claimed exact prediction interval.
