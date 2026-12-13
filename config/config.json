@@ -1,0 +1,8 @@
+{
+  "cin_url": "https://explore-education-statistics.service.gov.uk/data-catalogue/data-set/34dfa821-0740-4ea6-a6ba-db3826a05865/csv",
+  "imd_upper_url": "https://assets.publishing.service.gov.uk/media/5d8b3d7aed915d0369518030/File_11_-_IoD2019_Local_Authority_District_Summaries__upper-tier__.xlsx",
+  "imd_lsoa_url": "https://assets.publishing.service.gov.uk/government/uploads/system/uploads/attachment_data/file/833982/File_7_-_All_IoD2019_Scores__Ranks__Deciles_and_Population_Denominators.csv",
+  "target": "cin_31march_rate",
+  "forecast_years": 3,
+  "random_state": 42
+}
